@@ -2,7 +2,7 @@ module github.com/tullo/otel-workshop-elastic
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 // replace github.com/tullo/otel-workshop => /home/anda/code/otel/workshop
 
